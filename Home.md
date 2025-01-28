@@ -1,3 +1,6 @@
+![Visitas](https://komarev.com/ghpvc/?username=huitemagico&repo=podaidvac&color=blue)
+![Visitas Página](https://hits.sh/github.com/huitemagico/podaidvac/wiki/Home/)
+[![Hits](https://hits.sh/github.com/huitemagico/podaidvac/wiki/Deliverables-proposal.svg)](https://hits.sh/github.com/huitemagico/podaidvac/wiki/Home/)
 This is the podaidvac wiki HOME!!
 
 IDEA: "Process-Oriented DAO with AI Definition and Verification of Acceptance Criteria" by HuiteMagico, January 28, 2025
