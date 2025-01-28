@@ -38,3 +38,4 @@ The idea aligns with the goals of creativity, the mission to make financial serv
 
 (3) Real-world Application: The idea and project are relevant and practical, as the rapid evolution of AI makes integrating it into smart contracts feasible.
 
+![Excerpt of an example of Flow of the DAO process](https://github.com/huitemagico/podaidvac/blob/main/pictures/CharitalDao01.jpg)
